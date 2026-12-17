@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Все товары</title>
+    <link rel="stylesheet" href="../forAll/styles/productsListStyle.css">
+    <link rel="stylesheet" href="../forAll/styles/adminMainStyle.css">
+
+</head>
+<body>
+
+    <div class="product-container">
+        <h2>Все товары: </h2>
+        <div style="margin-left: 35px">
+            <button type="button" class="gen-button">
+                <a href="adminHomePage.html" class="button-link">Вернуться в главное меню</a>
+            </button>
+        </div>
+        <br>
+        <label for="sortSelect">Сортировка:</label>
+        <select id="sortSelect">
+            <option value="az">По умолчанию</option>
+            <option value="az">По алфавиту (A-Z)</option>
+            <option value="za">По алфавиту (Z-A)</option>
+        </select>
+        <div id="productList" class="product-list"></div>
+    </div>
+
+    <script src="scripts/displayProdListToEdit.js"></script>
+
+</body>
+</html>

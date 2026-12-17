@@ -1,0 +1,299 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: 'Dosis', sans-serif;
+  background-color:#eecbff;
+}
+/*------------------------------------------------------------------ Кнопка наверх -------------------------------------------------------------------*/
+#go-to-top {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button at the bottom of the page */
+  right: 30px; /* Place the button 30px from the right */
+  z-index: 99; /* Make sure it does not overlap */
+  border: none; /* Remove borders */
+  outline: none; /* Remove outline */
+  background-color: gold; /* Set a background color */
+  color: white; /* Text color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+
+  border-radius: 10px; /* Rounded corners */
+  font-size: 17px; /* Increase font size */
+}
+
+#go-to-top:hover {
+  font-size: 20px; /* Add a dark-grey background on hover */
+}
+/*--------------------------------------------------------------------- Карусель ------------------------------------------------------------------*/
+
+.carousel-container {
+  width: 346px; /* фиксированная ширина */
+  height: 500px; /* фиксированная высота */
+  margin-left: 30px;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--lx-gap);
+
+
+  .carousel {
+    width: 346px; /* фиксированная ширина */
+    height: 500px; /* фиксированная высота */
+    position: relative;
+    overflow: hidden;
+  }
+
+
+    .item {
+      opacity: 1;
+      width: 100%;
+      height: 100%;
+      display: none;
+      transition: opacity 0.5s ease-in-out;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        object-position: center;
+        transition: 1s;
+      }
+
+      img:hover {
+        transform: scale(1.5); /* Увеличиваем масштаб */
+      }
+
+
+
+      &.active {
+        opacity: 1;
+        display: block;
+      }
+    }
+  }
+
+  .btn{
+    padding: 1em 1em;
+    position: absolute;
+    transform: translateY(-50%);
+    top: 48%;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 900;
+    color: #10100e;
+    background-color: #ffe135;
+    transition: transform 0.2s ease-in-out;
+
+    &:active,
+    &:focus {
+      transform: translateY(-50%) scale(0.9);
+    }
+
+    &:hover {
+      transform: translateY(-50%) scale(0.96);
+    }
+  }
+
+  .prev {
+    left: 0%;
+  }
+
+  .next {
+    right: 0%;
+  }
+
+  .dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    z-index: 1;
+    margin-top: -20px;
+
+    .dot {
+      cursor: pointer;
+      height: 10px;
+      width: 10px;
+      background-color: #d4ffea;
+      transition: background-color 0.2s ease;
+      border-radius: 50%;
+
+      &.active,
+      &:hover {
+        background-color: #ffbf00;
+      }
+    }
+  }
+}
+.test-div{
+text-align:center;
+}
+/*--------------------------------------------------Стрелки для кнопок на карусели---------------------------------------------------------------------*/
+.arrow {
+  border: solid black;
+  border-width: 0 3px 3px 0;
+  display: inline-block;
+  padding: 3px;
+}
+.left {
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg);
+}
+.right {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
+
+.product-container {
+  max-width: 1300px;
+  margin: 0; /* Убрать автоцентрирование */
+  display: flex;
+  gap: 30px;
+  padding: 20px 0; /* Убираем боковые отступы */
+  box-sizing: border-box;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 18px;
+  font-family: 'Dosis', sans-serif;
+  color: #3a2e6c;
+}
+
+.product-info ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+.product-info ul li{
+  margin-bottom: 10px;
+}
+
+.product-info .price, .stock, #quantity{
+  font-size: 22px;
+  font-weight: bold;
+  color: #6a329f;
+  margin-bottom: 10px;
+}
+
+.add-to-cart {
+  padding: 10px;
+  background-color: #ffe135;
+  border: none;
+  color: #6a329f;
+  font-weight: bold;
+  font-family: Comic Sans MS;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #ffd700;
+  color: #333; /* Меняем цвет текста для контраста */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Добавляем тень */
+}
+.add-to-cart:active {
+  background-color: #e0a800; /* Темнее при нажатии */
+  transform: scale(0.95);    /* Легкое уменьшение */
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2); /* Вдавленность */
+}
+
+.product-info ul,
+.product-info div {
+  line-height: 1.5;        /* Межстрочный интервал */
+  text-align: justify;     /* Выравнивание по ширине */
+}
+
+.increase, .decrease {
+    cursor: pointer;
+}
+
+.contact-footer {
+    background-color: #111;
+    color: #eee;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    margin-top: 400px;
+}
+
+.contact-footer h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #f2f2f2;
+}
+
+.contact-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contact-item {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.contact-item a {
+    color: #4fc3f7;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.social-links {
+    margin-top: 8px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s ease;
+}
+
+.social-links img:hover {
+    transform: scale(1.2);
+}
+
+/* блок рекомендуемых товаров */
+.recommended-products {
+  flex: 0 0 300px;
+  background-color: rgba(0, 150, 255, 0.1);
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 0 10px rgba(106, 50, 159, 0.15);
+  color: #6a329f;
+  font-family: 'Dosis', sans-serif;
+  overflow-y: auto;
+  max-height: 500px; /* чтобы скроллился */
+}
+
+.recommended-products h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-size: 22px;
+  border-bottom: 2px solid #6a329f;
+  padding-bottom: 5px;
+}
+
+
+
+

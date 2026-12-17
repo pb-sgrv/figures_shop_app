@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shop_app_db
+    username: postgres
+    password: ${DB_PASSWORD}
+  assets:
+    path: file:./web/
+server:
+  port: 8080

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated SOS Page</title>
+    <link rel="stylesheet" href="../styles/regSuccessStyle.css" />
+  </head>
+  <body>
+    <div class="container center">
+      <div class="rope center">
+        <div class="legs center">
+          <div class="boot-l"></div>
+          <div class="boot-r"></div>
+        </div>
+        <div class="costume center">
+          <div class="spider">
+            <div class="s1 center"></div>
+            <div class="s2 center"></div>
+            <div class="s3"></div>
+            <div class="s4"></div>
+          </div>
+          <div class="belt center"></div>
+          <div class="hand-r"></div>
+          <div class="hand-l"></div>
+          <div class="neck center"></div>
+          <div class="mask center">
+            <div class="eye-l"></div>
+            <div class="eye-r"></div>
+          </div>
+          <div class="cover center"></div>
+        </div>
+      </div>
+    </div>
+    <div class="text-below">Регистрация прошла успешно!</div>
+    <div class="text-below" id="time-text"></div>
+    <div class="text-below"><a href="../../login.html">назад</a></div>
+
+    <script>
+      let current_client = localStorage.getItem("newClientName");
+      function updateTimeText() {
+        const hour = new Date().getHours();
+        let message = "";
+
+        if (hour >= 6 && hour < 12) {
+          message = "Доброе утро, " + current_client + "!";
+        } else if (hour >= 12 && hour < 18) {
+          message = "Добрый день, " + current_client + "!";
+        } else if (hour >= 18 && hour < 23) {
+          message = "Добрый вечер, " + current_client + "!";
+        } else {
+          message = "Доброй ночи, " + current_client + "!";
+        }
+
+        document.getElementById("time-text").textContent = message;
+      }
+
+      updateTimeText(); // Вызываем функцию при загрузке страницы
+    </script>
+  </body>
+</html>

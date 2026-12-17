@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, userAccount-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Action Mania</title>
+
+    <link rel="shortcut icon" href="../forAll/img/img_main/DALLE_Logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../forAll/img/img_main/DALLE_Logo.png">
+    <link rel="stylesheet" href="../forAll/styles/homeStyle.css">
+    <link rel="stylesheet" href="../forAll/styles/headerStyle.css">
+
+
+</head>
+<body>
+    <!-- Шапочка -->
+    <div id="header-container" class="header-container"></div>
+
+    <!-- Основное меню -->
+    <div class="carousel-container">
+        <div class="carousel">
+            <div class="item active">
+                <img src="../forAll/img/img_main/world1.jpg" alt="Фантастика: космопорт" />
+                <p class="caption">Action Mania</p>
+            </div>
+            <div class="item">
+                <img src="../forAll/img/img_main/world2.jpg" alt="Фэнтези: лунные руины" />
+                <p class="caption">Action Mania</p>
+            </div>
+        </div>
+        <div class="dots"></div>
+        <button class="btn prev"><i class="arrow left"></i></button>
+        <button class="btn next"><i class="arrow right"></i></button>
+
+    </div>
+    <div class="popular-products-wrapper">
+        <h2>Популярные товары</h2>
+        <br>
+        <div class="goods">
+            <img src="../forAll/img/img_for_figures/Brass_Tide/1.jpg" alt="Brass Tide" class="productImage" data-product-id="Brass Tide"/>
+            <img src="../forAll/img/img_for_figures/Nova_Dash/1.jpg" alt="Nova Dash" class="productImage" data-product-id="Nova Dash"/>
+            <img src="../forAll/img/img_for_figures/Orbit_Iris/1.jpg" alt="Orbit Iris" class="productImage" data-product-id="Orbit Iris"/>
+        </div>
+        <div class="goods">
+            <img src="../forAll/img/img_for_figures/Verdant_Oath/1.jpg" alt="Verdant Oath" class="productImage" data-product-id="Verdant Oath"/>
+            <img src="../forAll/img/img_for_figures/Ember_Veil/1.jpg" alt="Ember Veil" class="productImage" data-product-id="Ember Veil"/>
+            <img src="../forAll/img/img_for_figures/Atlas_Nocturne/1.jpg" alt="Atlas Nocturne" class="productImage" data-product-id="Atlas Nocturne"/>
+        </div>
+    </div>
+    <br><br>
+
+    <footer class="contact-footer">
+        <h2>Контакты</h2>
+        <div class="contact-content">
+            <div class="contact-item">
+                <strong>Email:</strong>
+                <a href="mailto:support@actionmania.com">support@actionmania.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Телефон:</strong>
+                <a href="tel:+79998223493">+7 (999) 822-34-93</a>
+            </div>
+            <div class="contact-item">
+                <strong>Адрес:</strong>
+                <span>г. Москва, Комсомолский проспект, 29</span>
+            </div>
+            <div class="contact-item">
+                <strong>Мы в соцсетях:</strong>
+                <div class="social-links">
+                    <a href="https://vk.com" title="ВКонтакте">VK</a>
+                    <a href="https://telegram.org" title="Telegram">Telegram</a>
+                    <a href="https://www.youtube.com" title="YouTube">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button onclick="scrollToTop()" id="go-to-top" title="Go to top">▲</button>
+
+    <script src="../forAll/scripts/cartNum.js"></script>
+    <script src="../forAll/scripts/carouselScript.js"></script>
+    <script src="../forAll/scripts/backToTopScript.js"></script>
+    <script src="../forAll/scripts/getCategories.js"></script>
+    <script src="../forAll/scripts/homeProdInteract.js"></script>
+    <script src="../forAll/scripts/loadHeader.js"></script>
+    <script src="../forAll/scripts/getCurrentUserNameScript.js"></script>
+</body>
+</html>

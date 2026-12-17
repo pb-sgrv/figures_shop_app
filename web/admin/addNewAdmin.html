@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить администратора</title>
+    <link rel="stylesheet" href="../forAll/styles/adminMainStyle.css">
+</head>
+<body>
+    <h2>Добавление нового администратора</h2>
+    <form id = "addAdminForm">
+        <label for="adminLogin">Логин:</label>
+        <input type="text" id="adminLogin" placeholder = "Admin" required><br><br>
+        <label for="adminPass">Пароль:</label>
+        <input type="password" id="adminPass" placeholder = "Admin" required>
+        <span class="toggle-password"
+              onmousedown="showPassword()"
+              onmouseup="hidePassword()"
+              onmouseleave="hidePassword()"
+              style="cursor: pointer">
+                👁️
+            </span>
+        <br><br>
+        <button type="button" id="regAdminButton" class="gen-button">Добавить!</button>
+        <br><br>
+    </form>
+    <button type="button" class="gen-button">
+        <a href="adminHomePage.html" class="button-link">Вернуться в главное меню</a>
+    </button>
+    <br><br>
+    <button><a href="/logout" class="button-link">Выйти из аккаунта администратора</a></button>
+    <script src="scripts/addAdmin.js"></script>
+    <script>
+        const passwordInput = document.getElementById("adminPass");
+
+        function showPassword() {
+            passwordInput.type = "text";
+        }
+
+        function hidePassword() {
+            passwordInput.type = "password";
+        }
+    </script>
+</body>
+</html>

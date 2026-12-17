@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Товары категории</title>
+    <link rel="stylesheet" href="../forAll/styles/headerStyle.css">
+    <link rel="stylesheet" href="../forAll/styles/productsListStyle.css">
+</head>
+<body>
+    <!-- Шапочка -->
+    <div id="header-container" class="header-container"></div>
+
+    <!-- Основное меню -->
+    <div class="container">
+        <h2>Товары категории: <span id="categoryName"></span></h2>
+        <label for="sortSelect">Сортировка:</label>
+        <select id="sortSelect">
+            <option value="az">По умолчанию</option>
+            <option value="az">По алфавиту (A-Z)</option>
+            <option value="za">По алфавиту (Z-A)</option>
+        </select>
+        <div id="productList" class="product-list"></div>
+    </div>
+    <button onclick="scrollToTop()" id="go-to-top" title="Go to top">▲</button>
+    <script src="../forAll/scripts/getProdsOfCategory.js"></script>
+    <script src="../forAll/scripts/cartNum.js"></script>
+    <script src="../forAll/scripts/loadHeader.js"></script>
+    <script src="../forAll/scripts/backToTopScript.js"></script>
+    <script src="../forAll/scripts/getCategories.js"></script>
+    <script src="../forAll/scripts/getCurrentUserNameScript.js"></script>
+</body>
+</html>

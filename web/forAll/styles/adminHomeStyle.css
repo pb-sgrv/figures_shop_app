@@ -1,0 +1,46 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+    background-color: #eecbff;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+ul li {
+    margin: 10px 0;
+}
+
+button{
+    background-color: #4cdbb7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+    vertical-align: middle;
+    border-radius: 6px;
+
+}
+button:hover{
+    background-color: #00cc99;
+}
+
+a {
+  color: #003366; /* Голубой цвет текста */
+  font-family: 'Comic Sans MS', sans-serif; /* Шрифт Comic Sans */
+  font-size: 25px;
+  text-decoration: none; /* Убираем подчеркивание */
+  transition: color 0.3s ease, transform 0.2s ease; /* Плавный переход для цвета и масштаба */
+}
+
+a:hover {
+  color: #ff6600; /* Оранжевый цвет текста при наведении */
+  transform: scale(1.1); /* Увеличение текста при наведении */
+}

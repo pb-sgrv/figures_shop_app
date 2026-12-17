@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: Comic Sans MS;
+  background-color:#eecbff;
+}
+
+#custom-list {
+    list-style: none; /* убираем стандартные маркеры */
+    padding-left: 10px;  /* убираем отступ */
+}
+
+#custom-list li {
+    position: relative;
+    padding-left: 60px; /* отступ для своей иконки */
+    margin-bottom: 20px;
+}
+
+#custom-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: -3px;
+    width: 40px;
+    height: 40px;
+    background-image: url("/forAll/img/img_main/DALLE_Logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}

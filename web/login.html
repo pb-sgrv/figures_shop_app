@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <title>Авторизация</title>
+    <link rel="shortcut icon" href="forAll/img/img_main/DALLE_Logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="forAll/img/img_main/DALLE_Logo.png">
+    <link rel="stylesheet" type="text/css" href="forAll/styles/loginStyle.css">
+</head>
+<body>
+<div class="background">
+    <div class="shape"></div>
+    <div class="shape"></div>
+</div>
+<div class="container">
+    <form class="form-signin" method="post" action="/login">
+        <h3 class="form-signin-heading">Войдите в аккаунт</h3>
+        <p>
+            <label for="username" class="sr-only">Адрес электронной почты</label>
+            <input type="text" id="username" name="username" class="form-control"
+                   placeholder="example@email.com" required="" autofocus=""
+                   oninvalid="this.setCustomValidity('Пожалуйста, введите логин!')"
+                   oninput="this.setCustomValidity('')">
+        </p>
+        <p>
+            <label for="password" class="sr-only">Пароль </label>
+            <input type="password" id="password" name="password" class="form-control" placeholder="password" required=""
+                   oninvalid="this.setCustomValidity('Пожалуйста, введите пароль!')"
+                   oninput="this.setCustomValidity('')">
+            <span class="toggle-password"
+                  onmousedown="showPassword()"
+                  onmouseup="hidePassword()"
+                  onmouseleave="hidePassword()"
+                  style="cursor: pointer">
+                    👁️
+                </span>
+        </p>
+        <input name="_csrf" type="hidden" value="29mjw9DPJQGJNioiKJLkdT2CxLm5KAzqXo4kTy2xLKriSsUX7OrH8-WtQDGkDxMREb_QRgqy6diJHzTHbOtGex-GHJPVeP0k">
+        <br><p><a href="forAll/public/regClient.html" >Еще нет аккаунта?</a></p>
+        <div id="error-message" style="color:red; text-align:center; margin-top: 20px; margin-bottom: -25px; display:none;">
+            Неверный логин или пароль!
+        </div>
+        <button class="btn btn-lg btn-primary btn-block" type="submit">Войти</button>
+    </form>
+</div>
+
+<script>
+    // Функция для отображения сообщения об ошибке
+    window.onload = function() {
+        var urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.has('error')) {
+            document.getElementById("error-message").style.display = 'block';
+        }
+    }
+    const passwordInput = document.getElementById("password");
+
+    function showPassword() {
+        passwordInput.type = "text";
+    }
+
+    function hidePassword() {
+        passwordInput.type = "password";
+    }
+</script>
+</body>
+</html>

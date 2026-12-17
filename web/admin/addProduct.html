@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавление товара</title>
+    <link rel="stylesheet" href="../forAll/styles/adminMainStyle.css">
+</head>
+<body>
+    <h2>Добавление товара</h2>
+
+    <form id="productForm">
+        <label for="productName">Название товара:</label>
+        <input type="text" id="productName" placeholder = "Название" required><br><br>
+
+        <label for="manufacturer">Производитель:</label>
+        <input type="text" id="manufacturer" placeholder = "Производитель" required><br><br>
+
+        <label for="description">Описание товара:</label>
+        <textarea id="description" placeholder="Описание" required></textarea>
+
+
+        <label>Категории:</label>
+        <div id="categoriesList">
+            <div class="category-entry">
+                <input type="text" class="category-input" placeholder="Название категории">
+            </div>
+        </div>
+        <button type="button" onclick="addCategory()" class="gen-button">+</button>
+        <br><br>
+
+        <label for="price">Цена:</label>
+        <input type="number" id="price"  placeholder = "8000" required><br><br>
+        <label for="stock">Наличие:</label>
+        <input type="number" id="stock"  placeholder = "5" required><br><br>
+        <button type="button" onclick="submitProduct()" class="gen-button">Добавить!</button>
+        <br><br>
+    </form>
+    <button type="button" class="button-link">
+        <a href="adminHomePage.html" class="button-link">Вернуться в главное меню</a>
+    </button>
+    <br><br>
+    <button><a href="/logout" class="button-link">Выйти из аккаунта администратора</a></button>
+
+    <script src="scripts/addProduct.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои заказы</title>
+    <link rel="stylesheet" href="../forAll/styles/ordersStyle.css">
+    <link rel="stylesheet" href="../forAll/styles/headerStyle.css">
+</head>
+<body>
+    <!-- Шапочка -->
+    <div id="header-container" class="header-container"></div>
+
+    <!-- Основное меню -->
+    <div class="orders-container">
+        <h2>Мои заказы</h2>
+        <table id="orders-table">
+            <thead>
+                <tr>
+                    <th>Номер заказа</th>
+                    <th>Дата оформления</th>
+                    <th>Общая стоимость</th>
+                </tr>
+            </thead>
+            <tbody class="table-header"></tbody>
+        </table>
+    </div>
+
+    <script src="../forAll/scripts/ordersTableFill.js"></script>
+    <script src="../forAll/scripts/cartNum.js"></script>
+    <script src="../forAll/scripts/loadHeader.js"></script>
+    <script src="../forAll/scripts/getCategories.js"></script>
+    <script src="../forAll/scripts/getCurrentUserNameScript.js"></script>
+
+</body>
+</html>

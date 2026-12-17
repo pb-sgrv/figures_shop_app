@@ -1,0 +1,81 @@
+body {
+    font-family: 'Dosis', sans-serif;
+    background-color: #eecbff;
+}
+.remove-btn {
+    background-color: red;
+    font-weight: bold;
+    cursor: pointer;
+}
+.remove-btn:hover {
+    background-color: firebrick;
+}
+h2 {
+    color: #6a329f;
+}
+input, button {
+    font-family: Comic Sans MS;
+    border: none;
+    border-radius: 5px;
+}
+
+input {
+    width: 30%;
+    font-size: 16px;
+    padding-left: 10px;  /* Добавляет отступ слева */
+    padding-right: 10px; /* Добавляет отступ справа */
+    text-align: justify; /* Выравнивает текст по ширине внутри поля */
+}
+button{
+    background-color: #4cdbb7;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+    vertical-align: middle;
+    padding: 2px 8px;
+
+}
+button.gen-button {
+    font-size: 15px; /* Увеличиваем размер шрифта, если нужно */
+    text-align: center; /* Центрируем текст внутри кнопки */
+    white-space: nowrap;
+}
+
+.button-link {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+button:hover{
+    background-color: #00cc99;
+}
+
+.category-entry {
+    display: flex;
+    gap: 10px;
+}
+#categoriesList {
+    display: inline-block; /* Размещает div с инпутом в одну строку с label */
+    vertical-align: middle; /* Для выравнивания по вертикали */
+}
+input.category-input {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 200px; /* Устанавливаем ширину инпута */
+}
+textarea {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 400px;
+    height: 100px; /* Увеличь по вкусу */
+    font-size: 16px;
+    font-family: Comic Sans MS;
+    padding: 10px;
+    resize: vertical; /* чтобы можно было растянуть вручную */
+    box-sizing: border-box;
+}
+label, textarea {
+    display: block;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,44 @@
+@startuml
+class Product {
+  - id: Long
+  - name: String
+  - description: String
+  - price: BigDecimal
+  - category: String
+  + getId(): Long
+  + getName(): String
+  + getDescription(): String
+  + getPrice(): BigDecimal
+  + getCategory(): String
+}
+
+class Cart {
+  - id: Long
+  - items: List<Product>
+  + addItem(product: Product): void
+  + removeItem(product: Product): void
+  + getItems(): List<Product>
+  + getTotalPrice(): BigDecimal
+}
+
+class User {
+  - id: Long
+  - username: String
+  - password: String
+  - email: String
+  + getId(): Long
+  + getUsername(): String
+  + getEmail(): String
+  + validatePassword(password: String): boolean
+}
+
+class Admin {
+  - adminId: Long
+  + addProduct(product: Product): void
+  + removeProduct(product: Product): void
+  + registerAdmin(admin: Admin): void
+}
+
+User <|-- Admin
+Cart "1" *-- "*" Product : contains
+@enduml

@@ -1,0 +1,149 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-family: 'Dosis', sans-serif;
+  background-color:#eecbff;
+}
+h2, h3 {
+    color: #6a329f;
+    text-align: center;
+}
+/*--------------------------------------------------Список товаров---------------------------------------------------------------------*/
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px 10px;
+    margin: 40px auto;
+}
+
+.product-item {
+    background-color: rgba(0, 150, 255, 0.1);
+    border: 3px solid #444;
+    border-radius: 12px;
+    padding: 10px;
+    width: 220px;
+    height: 320px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+    font-family: Comic Sans MS;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border-color: #ffbf00;
+}
+
+.product-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.product-item p {
+    font-size: 16px;
+    font-weight: bold;
+    color: #6a329f;
+    margin: 0;
+    padding: 0 5px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#productList, #cartList {
+    list-style-type: none;
+}
+
+#productList li, #cartList li {
+    display: list-item;
+    margin-bottom: 20px;
+    color: #333;
+    padding-left: 60px; /* дополнительный отступ для элементов */
+    background-image: url("/forAll/img/img_main/DALLE_Logo.png");
+    background-repeat: no-repeat;
+    background-position: left center; /* позиционируем изображение слева */
+
+}
+
+/*--------------------------------------------------Кнопка удаления---------------------------------------------------------------------*/
+
+#cartList button {
+    background-color: #ff4d4d; /* Красный цвет */
+    color: white; /* Белый текст */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-left: 12px;
+}
+
+#cartList button:hover {
+    background-color: #e60000; /* Более темный красный при наведении */
+    transform: scale(1.05); /* Легкое увеличение */
+}
+
+/*--------------------------------------------------Сортировка товаров---------------------------------------------------------------------*/
+
+label[for="sortSelect"] {
+    display: inline-block;
+    font-weight: bold;
+    color: #6a329f;
+    font-size: 1.1em;
+    margin-left: 35px;
+}
+
+#sortSelect {
+    background-color: #ffffff;
+    color: #6a329f;
+    font-family: 'Comic Sans MS', sans-serif;
+    border: 2px solid #6a329f;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: border-color 0.3s ease, transform 0.2s ease;
+    margin-bottom: 20px;
+    margin-left: 10px;
+
+}
+
+#sortSelect:hover {
+    border-color: #ff6600;
+    transform: scale(1.05);
+}
+
+
+#go-to-top {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background-color: gold;
+  color: white;
+  cursor: pointer;
+
+  border-radius: 10px;
+  font-size: 17px;
+}
+
+#go-to-top:hover {
+  font-size: 20px;
+}

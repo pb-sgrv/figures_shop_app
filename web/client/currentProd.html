@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Товар</title>
+    <link rel="stylesheet" href="../forAll/styles/productPageStyle.css">
+    <link rel="stylesheet" href="../forAll/styles/headerStyle.css">
+</head>
+<body>
+    <!-- Шапочка -->
+    <div id="header-container" class="header-container"></div>
+
+    <!-- Основное меню -->
+    <div class="product-container">
+        <!-- Карусель с изображениями товара -->
+        <div class="carousel-container">
+            <div class="carousel">
+                <!-- Стрелки -->
+                <button class="btn prev">‹</button>
+                <button class="btn next">›</button>
+                <!-- Точки -->
+                <div class="dots"></div>
+            </div>
+        </div>
+
+        <!-- Правая часть с информацией о товаре -->
+        <div class="product-info">
+            <ul>
+                <li><strong>Название:</strong> <span id="prod_name">Загрузка...</span></li>
+                <li><strong>Производитель:</strong> <span id="manufacturer">Загрузка...</span></li>
+                <li><strong>Описание:</strong> <span id="description">Загрузка...</span></li>
+                <li><strong>Цена:</strong> <span class="price" id="price">Загрузка...</span></li>
+                <li><strong>Наличие:</strong> <span class="stock" id="stock">Загрузка...</span></li>
+                <li>
+                    <strong>Количество:</strong>
+                    <button id="decrease" class="decrease">−</button>
+                    <span id="quantity">1</span>
+                    <button id="increase" class="increase">+</button>
+                </li>
+            </ul>
+            <button class="add-to-cart">Добавить в корзину</button>
+        </div>
+        <!-- Блок с рекомендуемыми товарами -->
+        <div class="recommended-products">
+            <h3>Рекомендуем также</h3>
+            <div class="recommended-list">
+                <!-- Здесь будут динамически подгружаться рекомендуемые товары -->
+                <p>Загрузка...</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="contact-footer">
+        <h2>Контакты</h2>
+        <div class="contact-content">
+            <div class="contact-item">
+                <strong>Email:</strong>
+                <a href="mailto:support@actionmania.com">support@actionmania.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Телефон:</strong>
+                <a href="tel:+79998223493">+7 (999) 822-34-93</a>
+            </div>
+            <div class="contact-item">
+                <strong>Адрес:</strong>
+                <span>г. Москва, Комсомолский проспект, 29</span>
+            </div>
+            <div class="contact-item">
+                <strong>Мы в соцсетях:</strong>
+                <div class="social-links">
+                    <a href="https://vk.com" title="ВКонтакте">VK</a>
+                    <a href="https://telegram.org" title="Telegram">Telegram</a>
+                    <a href="https://www.youtube.com" title="YouTube">YouTube</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../forAll/scripts/cartNum.js"></script>
+    <script src="../forAll/scripts/loadHeader.js"></script>
+    <script src="../forAll/scripts/getCurrentProduct.js"></script>
+    <script src="../forAll/scripts/getRecomProd.js"></script>
+    <script src="../forAll/scripts/getCategories.js"></script>
+    <script src="../forAll/scripts/getPicturesForProd.js"></script>
+    <script src="../forAll/scripts/addItemToCart.js"></script>
+    <script src="../forAll/scripts/getCurrentUserNameScript.js"></script>
+
+</body>
+</html>

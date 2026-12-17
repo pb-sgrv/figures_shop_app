@@ -1,0 +1,53 @@
+HELP.md
+/.private-original-images/
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### macOS ###
+.DS_Store
+
+### Local configuration ###
+.env
+.env.*
+!.env.example
+src/main/resources/application-local.yml
+
+### Local build artifacts and generated data ###
+out/
+*.log
+data/*
+!data/.gitkeep
+user_views.json
+user_vector.json
+recommended_cluster.json
+structure.txt
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/

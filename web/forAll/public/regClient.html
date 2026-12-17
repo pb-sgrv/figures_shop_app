@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <link rel="shortcut icon" href="../img/img_main/DALLE_Logo.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="../img/img_main/DALLE_Logo.png">
+    <link rel="stylesheet" href="../styles/regStyle.css">
+
+</head>
+<body>
+    <div class="reg-form">
+        <script src="../scripts/getCities.js"></script>
+        <form id="regForm">
+            <h1>Регистрация</h1>
+            <p><a href="../../login.html">Вернуться к авторизации</a></p>
+            <label for="lastName_input">Фамилия:</label><br>
+            <input id="lastName_input" type="text" placeholder="Иванов"><br>
+            <label for="firstName_input">Имя: </label><br>
+            <input id="firstName_input" type="text" placeholder="Иван"><br>
+            <label for="patronym_input">Отчество:</label><br>
+            <input id="patronym_input" type="text" placeholder="Иванович"><br>
+            <label for="login_input">Почта:</label><br>
+            <input id="login_input" type="email" placeholder="example@email.com"><br>
+            <label for="pass_input">Пароль:</label><br>
+            <input id="pass_input" type="password" placeholder="password"><br>
+            <label for="dob_input">Дата рождения:</label><br>
+            <input id="dob_input" type="date"><br>
+            <label for="cities">Выберите город</label><br>
+            <select id="cities" name="города"></select><br><br>
+            <button id = "submitButton" class="button-3" role="button">Зарегистрироваться!</button>
+        </form>
+        <p id="reply"></p>
+    </div>
+    <script src="../scripts/regClient.js"></script>
+</body>
+</html>
